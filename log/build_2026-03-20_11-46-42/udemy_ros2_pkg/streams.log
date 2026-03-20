@@ -1,0 +1,42 @@
+[0.014s] Invoking command in '/home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/justiny/workspaces/ros2_py_ws/udemy_ros2_pkg -DCMAKE_INSTALL_PREFIX=/home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg
+[0.195s] -- The C compiler identification is GNU 11.4.0
+[0.496s] -- The CXX compiler identification is GNU 11.4.0
+[0.673s] -- Detecting C compiler ABI info
+[0.776s] -- Detecting C compiler ABI info - done
+[0.780s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.781s] -- Detecting C compile features
+[0.781s] -- Detecting C compile features - done
+[0.784s] -- Detecting CXX compiler ABI info
+[0.891s] -- Detecting CXX compiler ABI info - done
+[0.895s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.895s] -- Detecting CXX compile features
+[0.895s] -- Detecting CXX compile features - done
+[0.903s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.004s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.081s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.137s] -- Added test 'lint_cmake' to check CMake code style
+[1.138s] -- Added test 'xmllint' to check XML markup files
+[1.140s] -- Configuring done
+[1.145s] -- Generating done
+[1.147s] -- Build files have been written to: /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg
+[1.151s] Invoked command in '/home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/justiny/workspaces/ros2_py_ws/udemy_ros2_pkg -DCMAKE_INSTALL_PREFIX=/home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg
+[1.152s] Invoking command in '/home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg -- -j16 -l16
+[1.180s] Invoked command in '/home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg -- -j16 -l16
+[1.187s] Invoking command in '/home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg
+[1.192s] -- Install configuration: ""
+[1.194s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/ament_index/resource_index/package_run_dependencies/udemy_ros2_pkg
+[1.194s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/ament_index/resource_index/parent_prefix_path/udemy_ros2_pkg
+[1.195s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/environment/ament_prefix_path.sh
+[1.195s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/environment/ament_prefix_path.dsv
+[1.195s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/environment/path.sh
+[1.196s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/environment/path.dsv
+[1.196s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/local_setup.bash
+[1.196s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/local_setup.sh
+[1.196s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/local_setup.zsh
+[1.196s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/local_setup.dsv
+[1.196s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/package.dsv
+[1.197s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/ament_index/resource_index/packages/udemy_ros2_pkg
+[1.197s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/cmake/udemy_ros2_pkgConfig.cmake
+[1.197s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/cmake/udemy_ros2_pkgConfig-version.cmake
+[1.198s] -- Installing: /home/justiny/workspaces/ros2_py_ws/install/udemy_ros2_pkg/share/udemy_ros2_pkg/package.xml
+[1.199s] Invoked command in '/home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg
