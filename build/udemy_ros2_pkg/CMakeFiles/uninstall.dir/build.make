@@ -53,7 +53,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/justiny/workspaces/ros2_py_ws/udemy_ros2_pkg
+CMAKE_SOURCE_DIR = /home/justiny/workspaces/ros2_py_ws/src/udemy_ros2_pkg
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg
@@ -78,6 +78,6 @@ CMakeFiles/uninstall.dir/clean:
 .PHONY : CMakeFiles/uninstall.dir/clean
 
 CMakeFiles/uninstall.dir/depend:
-	cd /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/justiny/workspaces/ros2_py_ws/udemy_ros2_pkg /home/justiny/workspaces/ros2_py_ws/udemy_ros2_pkg /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
+	cd /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/justiny/workspaces/ros2_py_ws/src/udemy_ros2_pkg /home/justiny/workspaces/ros2_py_ws/src/udemy_ros2_pkg /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg/CMakeFiles/uninstall.dir/DependInfo.cmake --color=$(COLOR)
 .PHONY : CMakeFiles/uninstall.dir/depend
 

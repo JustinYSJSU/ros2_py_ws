@@ -57,7 +57,7 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/justiny/workspaces/ros2_py_ws/udemy_ros2_pkg
+CMAKE_SOURCE_DIR = /home/justiny/workspaces/ros2_py_ws/src/udemy_ros2_pkg
 
 # The top-level build directory on which CMake was run.
 CMAKE_BINARY_DIR = /home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg
@@ -197,6 +197,32 @@ udemy_ros2_pkg_uninstall/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/udemy_ros2_pkg_uninstall.dir/build.make CMakeFiles/udemy_ros2_pkg_uninstall.dir/build
 .PHONY : udemy_ros2_pkg_uninstall/fast
 
+#=============================================================================
+# Target rules for targets named ament_cmake_python_copy_scripts
+
+# Build rule for target.
+ament_cmake_python_copy_scripts: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ament_cmake_python_copy_scripts
+.PHONY : ament_cmake_python_copy_scripts
+
+# fast build rule for target.
+ament_cmake_python_copy_scripts/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ament_cmake_python_copy_scripts.dir/build.make CMakeFiles/ament_cmake_python_copy_scripts.dir/build
+.PHONY : ament_cmake_python_copy_scripts/fast
+
+#=============================================================================
+# Target rules for targets named ament_cmake_python_build_scripts_egg
+
+# Build rule for target.
+ament_cmake_python_build_scripts_egg: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 ament_cmake_python_build_scripts_egg
+.PHONY : ament_cmake_python_build_scripts_egg
+
+# fast build rule for target.
+ament_cmake_python_build_scripts_egg/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/ament_cmake_python_build_scripts_egg.dir/build.make CMakeFiles/ament_cmake_python_build_scripts_egg.dir/build
+.PHONY : ament_cmake_python_build_scripts_egg/fast
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -210,6 +236,8 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... test"
+	@echo "... ament_cmake_python_build_scripts_egg"
+	@echo "... ament_cmake_python_copy_scripts"
 	@echo "... udemy_ros2_pkg_uninstall"
 	@echo "... uninstall"
 .PHONY : help

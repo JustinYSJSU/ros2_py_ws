@@ -1,3 +1,5 @@
+#!/usr/bin/python3
+
 import rclpy # needed to use ros2 in python
 from rclpy.node import Node
 from std_msgs.msg import String # string message type to be used in publisher

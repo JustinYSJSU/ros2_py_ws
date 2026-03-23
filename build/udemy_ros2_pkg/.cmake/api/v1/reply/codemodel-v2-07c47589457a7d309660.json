@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-e6e239317a0b7dcf35cc.json",
+					"jsonFile" : "directory-.-c37faa898fc3ca948d98.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.12"
@@ -17,7 +17,9 @@
 					"targetIndexes" : 
 					[
 						0,
-						1
+						1,
+						2,
+						3
 					]
 				}
 			],
@@ -33,12 +35,28 @@
 					"targetIndexes" : 
 					[
 						0,
-						1
+						1,
+						2,
+						3
 					]
 				}
 			],
 			"targets" : 
 			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_scripts_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_scripts_egg-8f26b9431f023f059740.json",
+					"name" : "ament_cmake_python_build_scripts_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_scripts::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_scripts-35a089a2fbdfbeb49e07.json",
+					"name" : "ament_cmake_python_copy_scripts",
+					"projectIndex" : 0
+				},
 				{
 					"directoryIndex" : 0,
 					"id" : "udemy_ros2_pkg_uninstall::@6890427a1f51a3e7e1df",
@@ -60,7 +78,7 @@
 	"paths" : 
 	{
 		"build" : "/home/justiny/workspaces/ros2_py_ws/build/udemy_ros2_pkg",
-		"source" : "/home/justiny/workspaces/ros2_py_ws/udemy_ros2_pkg"
+		"source" : "/home/justiny/workspaces/ros2_py_ws/src/udemy_ros2_pkg"
 	},
 	"version" : 
 	{
